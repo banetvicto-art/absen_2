@@ -1,0 +1,169 @@
+{
+  "design_system": {
+    "typography": {
+      "font_family": {
+        "headings": "Manrope, sans-serif",
+        "body": "Inter, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "usage": {
+        "h1": "text-4xl font-bold tracking-tight text-primary",
+        "h2": "text-3xl font-semibold tracking-tight text-primary",
+        "h3": "text-2xl font-semibold tracking-tight text-primary",
+        "body": "text-base font-normal leading-relaxed text-muted-foreground",
+        "label": "text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70",
+        "mono_numbers": "font-mono tabular-nums tracking-tight"
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": "hsl(222.2 47.4% 11.2%)",
+        "primary_foreground": "hsl(210 40% 98%)",
+        "secondary": "hsl(210 40% 96.1%)",
+        "secondary_foreground": "hsl(222.2 47.4% 11.2%)",
+        "accent": "hsl(210 40% 96.1%)",
+        "accent_foreground": "hsl(222.2 47.4% 11.2%)",
+        "destructive": "hsl(0 84.2% 60.2%)",
+        "destructive_foreground": "hsl(210 40% 98%)",
+        "success": "hsl(142.1 76.2% 36.3%)",
+        "success_foreground": "hsl(355.7 100% 97.3%)",
+        "background": "hsl(0 0% 100%)",
+        "foreground": "hsl(222.2 84% 4.9%)",
+        "muted": "hsl(210 40% 96.1%)",
+        "muted_foreground": "hsl(215.4 16.3% 46.9%)",
+        "border": "hsl(214.3 31.8% 91.4%)"
+      },
+      "usage_rules": {
+        "dashboard_bg": "bg-background",
+        "card_bg": "bg-card text-card-foreground shadow-sm border border-border/50",
+        "sidebar_bg": "bg-secondary/30 border-r border-border",
+        "success_state": "text-green-600 bg-green-50 border-green-200",
+        "error_state": "text-red-600 bg-red-50 border-red-200"
+      }
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-8 lg:p-12",
+      "section_gap": "gap-8",
+      "component_gap": "gap-4",
+      "border_radius": {
+        "card": "rounded-xl",
+        "button": "rounded-md",
+        "input": "rounded-md"
+      }
+    },
+    "shadows": {
+      "card": "shadow-[0_2px_8px_rgba(0,0,0,0.04)]",
+      "hover": "hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300",
+      "dropdown": "shadow-lg border border-border/50"
+    }
+  },
+  "layout_strategies": {
+    "login_page": {
+      "structure": "grid grid-cols-1 lg:grid-cols-2 h-screen w-full overflow-hidden",
+      "left_panel": "flex flex-col justify-center items-center p-8 lg:p-12 bg-background relative z-10",
+      "right_panel": "hidden lg:block relative bg-muted",
+      "image_overlay": "absolute inset-0 bg-primary/10 mix-blend-multiply"
+    },
+    "dashboard": {
+      "structure": "flex h-screen bg-background",
+      "sidebar": "w-64 hidden md:flex flex-col border-r bg-card/50 backdrop-blur-xl",
+      "main_content": "flex-1 flex flex-col overflow-hidden",
+      "header": "h-16 border-b flex items-center px-6 justify-between bg-background/80 backdrop-blur-md sticky top-0 z-50",
+      "content_area": "flex-1 overflow-y-auto p-6 md:p-8"
+    },
+    "qr_section": {
+      "container": "flex flex-col items-center justify-center p-12 border-2 border-dashed border-border rounded-xl bg-secondary/20",
+      "qr_wrapper": "bg-white p-4 rounded-lg shadow-sm border border-border",
+      "timer": "font-mono text-4xl font-bold text-primary mt-6"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 h-10 px-4 py-2",
+      "ghost": "hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2",
+      "destructive": "bg-destructive text-destructive-foreground hover:bg-destructive/90 h-10 px-4 py-2"
+    },
+    "cards": {
+      "stat_card": "p-6 flex flex-col gap-2",
+      "attendance_card": "p-0 overflow-hidden"
+    },
+    "tables": {
+      "wrapper": "w-full overflow-auto rounded-md border",
+      "header": "bg-muted/50",
+      "row": "hover:bg-muted/50 transition-colors data-[state=selected]:bg-muted"
+    },
+    "inputs": {
+      "default": "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    }
+  },
+  "assets": {
+    "images": {
+      "login_background": {
+        "url": "https://images.unsplash.com/photo-1765371514743-45bd8e6c0a28?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODF8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwbW9kZXJuJTIwb2ZmaWNlJTIwYXJjaGl0ZWN0dXJlJTIwd2hpdGV8ZW58MHx8fHwxNzY4MTA1NzY0fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Modern minimalist office architecture",
+        "usage": "Right panel of login screen, object-cover w-full h-full"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "preferred_icons": {
+        "dashboard": "LayoutDashboard",
+        "users": "Users",
+        "qr_code": "QrCode",
+        "settings": "Settings",
+        "logout": "LogOut",
+        "check": "CheckCircle2",
+        "x": "XCircle",
+        "clock": "Clock"
+      }
+    }
+  },
+  "motion": {
+    "transitions": {
+      "default": "transition-all duration-200 ease-in-out",
+      "hover": "transition-colors duration-200"
+    },
+    "animations": {
+      "fade_in": "animate-in fade-in duration-500",
+      "slide_up": "animate-in slide-in-from-bottom-4 duration-500",
+      "pulse": "animate-pulse"
+    }
+  },
+  "accessibility": {
+    "rules": [
+      "Ensure all interactive elements have aria-labels if no text is present",
+      "Use semantic HTML (main, nav, aside, section)",
+      "Maintain 4.5:1 contrast ratio for text",
+      "Focus states must be visible (ring-2 ring-offset-2)"
+    ]
+  },
+  "instructions_to_main_agent": {
+    "file_extension": "Use .jsx for all components (NOT .tsx)",
+    "component_library": "Use shadcn/ui components located in src/components/ui/",
+    "styling": "Use Tailwind CSS utility classes exclusively",
+    "state_management": "Use React Context or simple state for this MVP",
+    "api_integration": "Mock API calls initially, but structure for FastAPI integration",
+    "critical_rule": "Do not use 'Inter' for headings. Use 'Manrope'. Import fonts in index.css or via Google Fonts link in index.html"
+  },
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
